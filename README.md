@@ -185,7 +185,9 @@ The LED indicator on the board reflects live data transfer activity — if it's 
 
 ## 👤 Author
 
-**[Aleeza Rizwan](https://github.com/its-aleezA)**
+- **[Aleeza Rizwan](https://github.com/its-aleezA)**
+- **[Ayesha Akhtar](https://github.com/AyeshaAkhtar08)**
+- **[Aliza Haider](https://github.com/alizahai)**
 
 ---
 
